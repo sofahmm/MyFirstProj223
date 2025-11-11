@@ -12,6 +12,7 @@ namespace aaa
         {
             //Создание массива на 20 чисел
             int[] numbers = new int[20];
+            lwjhrwfbwlrgsf
             Random random = new Random();//ГЕНЕРАТОР СЛУЧАЙНЫХ ЧИСЕЛ
             for (int i = 0; i < numbers.Length; i++)
             {
